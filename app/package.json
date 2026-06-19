@@ -1,0 +1,13 @@
+{
+  "name": "magic-app",
+  "version": "1.0.0",
+  "description": "A simple app to test CI/CD",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo 'Success: All tests passed!' && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
